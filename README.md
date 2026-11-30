@@ -1,143 +1,145 @@
-# ⚡ TITAN AI Trading Bot
+# 🤖 TITAN AI Trading Bot
 
-<p align="center">
+## 🚀 AI-Powered Crypto Trading Intelligence Platform
 
-<img src="https://img.shields.io/github/stars/ilhamfachrudin-24/TITAN-AI-Trading-Bot?style=for-the-badge">
+TITAN AI Trading Bot is an artificial intelligence powered crypto trading intelligence platform designed to analyze market conditions, explore trading strategies, and automate data-driven workflows.
 
-<img src="https://img.shields.io/github/forks/ilhamfachrudin-24/TITAN-AI-Trading-Bot?style=for-the-badge">
+The project combines artificial intelligence, blockchain technology, and trading analytics to create a smarter approach to crypto market research.
 
-<img src="https://img.shields.io/github/license/ilhamfachrudin-24/TITAN-AI-Trading-Bot?style=for-the-badge">
+---
 
-<img src="https://img.shields.io/github/last-commit/ilhamfachrudin-24/TITAN-AI-Trading-Bot?style=for-the-badge">
+# 📸 Preview
 
-</p>
+![TITAN AI Trading Bot Preview](assets/449171D7-BF91-47F2-8758-EE3F514BB294.png)
 
+---
 
-<p align="center">
+# ✨ Features
 
-<b>
-AI-Powered Cryptocurrency Trading Infrastructure
-</b>
+## 📊 Market Analysis
 
-</p>
+- AI-assisted market research
+- Crypto market insights
+- Trading data analysis
+- Strategy exploration
 
 
-<p align="center">
+## 🤖 AI Trading Intelligence
 
-Artificial Intelligence • Blockchain Intelligence • Automated Trading • Web3 Analytics
+- AI-assisted trading workflow
+- Automated analysis concept
+- Decision support system
+- Market pattern observation
 
-</p>
 
-⸻
+## ⚡ Automation Workflow
 
-🏗️ Architecture
+- Trading workflow automation
+- Data processing concept
+- Future AI agent integration
+- Efficient research pipeline
 
-                         MARKET DATA
-                 Binance / Bybit / OKX
-                         |
-                         ↓
-                Dexscreener / Birdeye
-                         |
-                         ↓
-                    TITAN AI CORE
-                         |
-              -------------------------
-                    AI Router
-                         |
-        --------------------------------------
-        ChatGPT     Grok     Gemini     Claude
-        DeepSeek              Perplexity
-        --------------------------------------
-                         |
-                         ↓
-              AI Consensus Engine
-                         |
-                    LONG / SHORT / WAIT
-                         |
-                         ↓
-              Risk Management Layer
-                         |
-                         ↓
-            Trading Execution Engine
-                         |
-                         ↓
-          Dashboard + Telegram Monitoring
 
-⸻
+## 🔗 Web3 & Crypto Support
 
-# 🎥 Demo Preview
+- Blockchain ecosystem research
+- Crypto asset analysis
+- DeFi market exploration
+- Solana ecosystem support
 
 
-## Dashboard Preview
+---
 
+# 🧠 AI Capabilities
 
-Coming soon:
+TITAN AI Trading Bot explores:
 
+- Artificial Intelligence
+- Machine Learning Concepts
+- Prompt Engineering
+- Data Analysis
+- Algorithmic Trading Concepts
 
-- AI Trading Dashboard
-- Market Intelligence Panel
-- Smart Money Scanner
-- Portfolio Analytics
 
+---
 
+# 🛠 Technology Stack
 
-## System Preview
+## Programming
 
+- Python
+- JavaScript
+- TypeScript
 
-TITAN AI provides:
 
+## AI & Development
 
-- Real-time AI analysis
+- AI Models
+- AI Coding Assistants
+- Automation Tools
 
-- Trading monitoring
 
-- Risk evaluation
+## Web3
 
-- Performance tracking
+- Blockchain Technology
+- Crypto Data
+- DeFi Ecosystem
 
 
-# 🖥️ Screenshots
+## Tools
 
+- GitHub
+- VS Code
 
-## AI Dashboard
 
+---
 
-![Dashboard Preview](./assets/dashboard.png)
+# 📂 Project Vision
 
+TITAN AI Trading Bot aims to become an intelligent crypto assistant that helps traders analyze markets, understand data, and improve decision-making through artificial intelligence.
 
+The long-term vision is building an AI-driven trading intelligence ecosystem.
 
-## Trading Terminal
+---
 
+# 🗺 Roadmap
 
-![Trading Terminal](./assets/trading.png)
+## Version 1.0
 
+✅ Repository foundation  
+✅ Project concept  
+✅ Documentation  
 
 
-## AI Consensus
+## Future Development
 
+- Real-time market data integration
+- AI trading assistant
+- Portfolio analytics dashboard
+- Risk management system
+- Automated strategy testing
+- AI agent workflow
 
-![AI Consensus](./assets/ai-consensus.png)
 
+---
 
-# 📚 API Documentation
+# 👨‍💻 Creator
 
+**Ilham Fachrudin**
 
-Backend API:
-http://localhost:8000/docs
+AI Content Creator | Copywriter | Web3 Builder | AI Automation Enthusiast
 
-Available modules:
 
+Portfolio:
 
-- Health API
+https://ilhamfachrudin-24.github.io
 
-- Trading API
 
-- AI API
+GitHub:
 
-- Exchange API
+https://github.com/ilhamfachrudin-24
 
-- Wallet API
 
-- Analytics API
+---
 
-- Telegram API
+⭐ Building the future of AI-powered crypto intelligence.
