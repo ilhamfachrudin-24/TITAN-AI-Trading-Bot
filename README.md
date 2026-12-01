@@ -2,37 +2,46 @@
 
 ## 🚀 AI-Powered Crypto Market Intelligence Platform
 
-TITAN AI Trading Bot is an AI-powered crypto intelligence platform designed to analyze market conditions, explore trading strategies, and support data-driven decision making.
 
-The platform combines Artificial Intelligence, Web3 technology, crypto analytics, and automation workflows to create a smarter crypto research experience.
+![TITAN AI Banner](assets/titan-dashboard.png)
 
-> ⚠️ TITAN AI is designed for market analysis and decision support. It does not guarantee trading profits or financial returns.
+
+TITAN AI is an AI-powered crypto market intelligence platform designed to analyze market conditions, process crypto information, and provide structured insights through artificial intelligence.
+
+The project combines:
+
+- 🤖 Artificial Intelligence
+- 📊 Crypto Analytics
+- 🌐 Web3 Technology
+- ⚡ Automation Workflow
+- 📈 Market Intelligence
+
+
+> ⚠️ Disclaimer: TITAN AI is an experimental intelligence platform for research and analysis purposes. It does not provide financial advice and does not guarantee trading profits.
+
 
 
 ---
 
-# 📸 Preview
-
-![TITAN AI Trading Bot Preview](assets/449171D7-BF91-47F2-8758-EE3F514BB294.png)
+# 🧠 Vision
 
 
----
+Crypto markets generate large amounts of complex information.
 
-# 🧠 Overview
-
-Crypto markets generate massive amounts of data every day.
-
-TITAN AI helps transform complex market information into structured insights through:
-
-- AI-assisted analysis
-- Crypto market intelligence
-- Automated workflows
-- Data-driven research
-- Web3 ecosystem exploration
+TITAN AI aims to transform this information into understandable intelligence through AI-assisted analysis and automation.
 
 
-The goal is to build an intelligent assistant that helps users understand markets more efficiently.
+The vision:
 
+Crypto Data
+  ↓
+AI Processing
+  ↓
+Market Intelligence
+  ↓
+Risk Analysis
+  ↓
+Decision Support
 
 ---
 
@@ -41,86 +50,116 @@ The goal is to build an intelligent assistant that helps users understand market
 
 ## 📊 Market Intelligence
 
-Analyze crypto market information with an AI-assisted approach.
+Analyze crypto market information with AI-assisted workflows.
 
-Features:
-
-- Market condition analysis
-- Trading research workflow
-- Data interpretation
-- Strategy exploration
-
-
----
-
-## 🤖 AI Trading Assistant
-
-TITAN AI explores AI-powered trading intelligence concepts.
 
 Capabilities:
 
-- AI-assisted market analysis
-- Trading workflow support
-- Pattern observation
-- Decision support system
+- Market condition analysis
+- Trend observation
+- Data interpretation
+- Research assistance
+
 
 
 ---
 
-## ⚡ Automation Engine
 
-Designed to improve research efficiency through automation.
+## 🤖 AI Analysis Engine
+
+
+TITAN AI explores artificial intelligence for crypto research.
+
+
+Features:
+
+- AI-assisted insights
+- Pattern analysis concepts
+- Market explanation
+- Automated research workflow
+
+
+
+---
+
+
+## 🛡 Risk Intelligence
+
+
+Understand market conditions using structured analysis.
+
 
 Includes:
 
-- Automated analysis workflow
-- Data processing pipeline
-- AI agent integration concept
-- Research automation
+- Risk scoring concept
+- Volatility observation
+- Market condition evaluation
 
-
----
-
-## 🔗 Web3 & Crypto Intelligence
-
-Built around modern blockchain ecosystems.
-
-Supports exploration of:
-
-- Cryptocurrency markets
-- Blockchain technology
-- DeFi ecosystem
-- Solana ecosystem research
 
 
 ---
 
-# 🏗 System Concept
 
-Crypto Data
-  ↓
-AI Analysis Engine
-  ↓
-Market Intelligence
-  ↓
-Risk & Strategy Insights
-  ↓
-Decision Support
+## ⚡ Automation Workflow
+
+
+Designed to improve crypto research efficiency.
+
+
+Includes:
+
+- Automated analysis pipeline
+- AI workflow integration
+- Data processing concepts
+
+
 
 ---
 
-# 🧠 AI Capabilities
+# 📊 Dashboard Preview
 
 
-TITAN AI explores:
+![TITAN AI Dashboard](assets/titan-dashboard.png)
 
 
-- Artificial Intelligence
-- Machine Learning Concepts
-- Prompt Engineering
-- Data Analysis
-- Algorithmic Trading Concepts
-- AI Automation
+
+The dashboard concept provides:
+
+- Asset overview
+- Market analysis
+- Risk intelligence
+- AI assistant interaction
+
+
+
+---
+
+# 🏗 System Architecture
+
+         Crypto Data Sources
+
+                ↓
+
+      Data Processing Layer
+
+                ↓
+
+      AI Intelligence Engine
+
+                ↓
+
+  ┌─────────────┼─────────────┐
+
+  ↓             ↓             ↓
+ Market       Risk         Strategy
+Analysis     Intelligence    Insights
+                ↓
+         TITAN AI Dashboard
+
+Detailed architecture:
+
+[Architecture Documentation](docs/ARCHITECTURE.md)
+
 
 
 ---
@@ -132,7 +171,7 @@ TITAN AI explores:
 
 - Python
 - FastAPI
-- AI Processing
+- API Services
 
 
 ## Frontend
@@ -142,88 +181,79 @@ TITAN AI explores:
 - Dashboard Interface
 
 
-## AI Integration
+## AI
 
 - AI Models
-- AI Assistants
 - Prompt Engineering
+- AI Automation
 
 
-## Web3
-
-- Blockchain Technology
-- Crypto Data
-- DeFi Ecosystem
-
-
-## Development Tools
+## Development
 
 - GitHub
-- VS Code
 - Docker
+- VS Code
+
 
 
 ---
 
-# 📂 Project Architecture
+# 📂 Project Structure 
 
 TITAN-AI-Trading-Bot
 
-│
-├── backend
+├── backend/
 │   ├── AI Engine
 │   ├── API Services
-│   ├── Analytics
-│   └── Trading Intelligence
-│
-├── assets
-│
-├── documentation
-│
-└── deployment
+│   └── Analytics
+
+├── frontend/
+│   └── Dashboard
+
+├── docs/
+│   └── ARCHITECTURE.md
+
+├── assets/
+│   └── titan-dashboard.png
+
+└── deployment/
 
 ---
 
 # 🗺 Roadmap
 
 
-## Version 1.0
+## ✅ Version 1.0
 
-✅ Repository foundation
-
-✅ Initial architecture
-
-✅ Documentation
-
-✅ AI intelligence concept
+- Project foundation
+- Initial architecture
+- Documentation
 
 
+## 🚧 Version 2.0
 
-## Version 2.0
-
-🚧 Real-time market data integration
-
-🚧 AI market assistant
-
-🚧 Portfolio analytics dashboard
-
-🚧 Risk management module
+- AI market assistant
+- Dashboard improvement
+- Data integration
+- Risk intelligence
 
 
+## 🔮 Future
 
-## Future Vision
-
+- Real-time analytics
 - Advanced AI agents
-- Strategy testing system
-- Market intelligence dashboard
-- Web3 analytics platform
+- Portfolio intelligence
+- Web3 data integration
+
 
 
 ---
 
-# 🎯 Vision
+# 🎯 Future Vision
 
-TITAN AI aims to become an intelligent crypto research assistant that combines artificial intelligence and blockchain data to help users understand market conditions and make more informed decisions.
+
+TITAN AI aims to become an intelligent crypto research assistant that helps users understand market information through artificial intelligence and automation.
+
 
 
 ---
@@ -233,12 +263,7 @@ TITAN AI aims to become an intelligent crypto research assistant that combines a
 
 **Ilham Fachrudin**
 
-AI Content Creator | Copywriter | Web3 Builder | AI Automation Enthusiast
-
-
-Portfolio:
-
-https://ilhamfachrudin-24.github.io
+AI Content Creator | Web3 Builder | AI Automation Enthusiast
 
 
 GitHub:
@@ -246,6 +271,7 @@ GitHub:
 https://github.com/ilhamfachrudin-24
 
 
+
 ---
 
-⭐ Building the future of AI-powered crypto intelligence.
+⭐ Building AI-powered intelligence tools for the future.
