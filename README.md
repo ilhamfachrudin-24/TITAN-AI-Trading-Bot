@@ -3,7 +3,7 @@
 ## 🚀 AI-Powered Crypto Market Intelligence Platform
 
 
-![TITAN AI Banner](assets/titan-dashboard.png)
+![TITAN AI Banner](assets/449171D7-BF91-47F2-8758-EE3F514BB294.png )
 
 
 TITAN AI is an AI-powered crypto market intelligence platform designed to analyze market conditions, process crypto information, and provide structured insights through artificial intelligence.
