@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TITAN AI Dashboard</title>
+
+
+<style>
+
+body {
+
+margin:0;
+
+font-family:Arial, sans-serif;
+
+background:#020617;
+
+color:white;
+
+}
+
+
+.container {
+
+max-width:1200px;
+
+margin:auto;
+
+padding:40px;
+
+}
+
+
+.header {
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:40px;
+
+}
+
+
+.logo {
+
+font-size:28px;
+
+font-weight:bold;
+
+color:#38bdf8;
+
+}
+
+
+.status {
+
+background:#16a34a;
+
+padding:8px 15px;
+
+border-radius:20px;
+
+font-size:14px;
+
+}
+
+
+
+
+
+.grid {
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+
+}
+
+
+
+
+
+.card {
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:20px;
+
+padding:25px;
+
+backdrop-filter:blur(10px);
+
+}
+
+
+
+
+
+.asset {
+
+font-size:30px;
+
+font-weight:bold;
+
+}
+
+
+
+.price {
+
+font-size:24px;
+
+margin:15px 0;
+
+}
+
+
+
+.bull {
+
+color:#22c55e;
+
+}
+
+
+.neutral {
+
+color:#facc15;
+
+}
+
+
+
+
+.analysis {
+
+margin-top:30px;
+
+}
+
+
+
+
+
+.score {
+
+font-size:50px;
+
+font-weight:bold;
+
+color:#38bdf8;
+
+}
+
+
+
+
+.progress {
+
+height:12px;
+
+background:#1e293b;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+
+
+.progress span {
+
+display:block;
+
+height:100%;
+
+width:78%;
+
+background:linear-gradient(
+90deg,
+#38bdf8,
+#a855f7
+);
+
+}
+
+
+
+
+.ai-box {
+
+margin-top:30px;
+
+padding:30px;
+
+background:linear-gradient(
+135deg,
+rgba(56,189,248,.15),
+rgba(168,85,247,.15)
+);
+
+border-radius:20px;
+
+}
+
+
+
+@media(max-width:800px){
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="header">
+
+
+<div class="logo">
+
+🤖 TITAN AI
+
+</div>
+
+
+<div class="status">
+
+AI System Online
+
+</div>
+
+
+</div>
+
+
+
+
+
+<h2>
+
+Crypto Intelligence Dashboard
+
+</h2>
+
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<div class="asset">
+
+BTC
+
+</div>
+
+<div class="price">
+
+$96,420
+
+</div>
+
+<p class="bull">
+
+▲ Bullish Trend
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="asset">
+
+ETH
+
+</div>
+
+<div class="price">
+
+$3,420
+
+</div>
+
+<p class="neutral">
+
+● Neutral
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="asset">
+
+SOL
+
+</div>
+
+<div class="price">
+
+$220
+
+</div>
+
+<p class="bull">
+
+▲ Strong Momentum
+
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="analysis card">
+
+
+<h2>
+
+🧠 AI Market Analysis
+
+</h2>
+
+
+<p>
+
+Market sentiment indicates positive momentum.
+Accumulation phase detected with medium risk exposure.
+
+</p>
+
+
+
+<h3>
+
+Risk Score
+
+</h3>
+
+
+<div class="score">
+
+78/100
+
+</div>
+
+
+
+<div class="progress">
+
+<span></span>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="ai-box">
+
+
+<h2>
+
+⚡ AI Assistant
+
+</h2>
+
+
+<p>
+
+"Based on current market conditions,
+SOL shows increasing volume and positive momentum.
+Monitor volatility before making decisions."
+
+</p>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</body>
+
+</html>
